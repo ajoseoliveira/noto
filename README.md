@@ -19,7 +19,7 @@ Se você instalou o Noto antes, baixe esta versão uma vez; daqui em diante o No
 
 ### Tarefas e visões
 
-- **Visões:** Hoje (com as atrasadas e o plano do dia), Entrada (tarefas sem projeto e sem data), Em breve (a partir de amanhã: 7 dias e "Mais adiante"), Concluídas, Projetos, Etiquetas e Busca (ignora acentos).
+- **Visões:** Hoje (com as atrasadas e o plano do dia), Entrada (tarefas sem projeto e sem data), Em breve (a partir de amanhã: 7 dias e "Mais adiante"), Revisar (que leva às páginas Concluídas e Metas), Projetos, Etiquetas e Busca (ignora acentos).
 - **Hoje já traz o plano do dia**, sem IA e sem botão: o cartão **Comece por** mostra a próxima tarefa, com o motivo; abaixo ficam **Atrasadas**, **Com hora** (tarefas e compromissos, com a linha "agora") e **Depois, nesta ordem**. **Reordenar** mostra **Subir** e **Descer** em cada tarefa, e **Voltar à ordem sugerida** desfaz a sua escolha.
 - **Adição rápida** (tecla `Q`), com linguagem natural em português:
   `Pagar conta amanhã às 10h p1 #Pessoal @casa`
@@ -41,14 +41,16 @@ Se você instalou o Noto antes, baixe esta versão uma vez; daqui em diante o No
 - **Bandeja:** fechar a janela esconde o Noto, que continua perto do relógio para avisar. Para sair de verdade, clique com o botão direito no ícone e escolha **Sair do Noto**.
 - **`Ctrl+Alt+N`** abre a Adição rápida de qualquer programa.
 
-### Modo Foco e Progresso
+### Modo Foco e Revisar
 
-- **Focar nesta:** botão no painel da tarefa e ícone de relógio que aparece ao passar o mouse na linha. Na tela **Progresso** dá para começar um **foco livre**, sem tarefa.
+- **Focar nesta:** botão no painel da tarefa e ícone de relógio que aparece ao passar o mouse na linha. Na tela **Revisar**, depois da primeira conclusão ou do primeiro foco, dá para começar um **foco livre**, sem tarefa.
 - **Pomodoro:** 25 minutos de foco, 5 de pausa curta e 15 de pausa longa a cada 4 focos. A pausa começa sozinha; o próximo foco espera o seu clique.
 - **Barra de foco:** mostra a fase, a rodada, o tempo e a tarefa, com Pausar/Continuar, Pular e Parar. O tempo também aparece no título da janela.
 - O fim de cada fase avisa com uma notificação do Windows e um aviso no Noto. O cronômetro continua certo com a janela escondida ou o computador suspenso.
 - Os minutos de foco ficam guardados por tarefa. O painel mostra, por exemplo, "Foco: 50 min no total · 25 min hoje".
-- **Progresso** (barra lateral) mostra os dias seguidos concluindo algo, com o recorde; as tarefas concluídas e o foco de hoje e dos últimos 7 dias; um gráfico dos últimos 7 dias; e as tarefas com mais foco na semana.
+- **Revisar** (barra lateral) é uma página só para olhar a semana: os dias seguidos concluindo algo, com o recorde; as metas do trimestre, dizendo se estão no ritmo ou atrás; tudo o que você concluiu nos últimos 7 dias, uma a uma; o foco de hoje e dos últimos 7 dias, com um gráfico; e as tarefas com mais foco na semana.
+- O botão **Fazer a revisão da semana com o Noto**, que precisa de uma IA conectada, abre uma conversa com o pedido pronto; ele só é enviado se você enviar.
+- As páginas **Concluídas** (as tarefas concluídas, de todo o tempo) e **Metas** continuam, ligadas a partir de Revisar: **Ver todas as concluídas** e **Ver as metas**.
 - O histórico de conclusões fica guardado à parte: tarefas que se repetem contam, reabrir desconta e excluir uma tarefa não apaga o histórico. Ele fica guardado por 2 anos.
 
 ### Inteligência artificial (opcional)
@@ -106,7 +108,7 @@ Por trás do Falar com o Noto há um agente com arquivos próprios, que você po
 
 ### Metas
 
-- A tela **Metas** (barra lateral) mostra o trimestre, com as metas de cada mês embaixo e as de cada semana embaixo delas. **Nova meta** cria uma.
+- A tela **Metas**, que se abre a partir de **Revisar** (**Ver as metas**), mostra o trimestre, com as metas de cada mês embaixo e as de cada semana embaixo delas. **Nova meta** cria uma.
 - **Uma meta tem:** nome, nível (trimestre, mês ou semana), período, meta mãe (a do nível acima), indicador opcional ("3 de 10 clientes") e situação (ativa, concluída ou abandonada).
 - **Progresso**, sempre em barra e em texto:
   - com indicador, é o feito dividido pelo alvo;
@@ -138,11 +140,12 @@ Em **Ajustes › Agenda**, cole o **"Endereço secreto no formato iCal"** da sua
 O **Cérebro** é o caderno de notas do Noto. As notas são arquivos de texto comuns (Markdown) na pasta de dados do Noto, e você pode abri-los em qualquer outro programa.
 
 - **Editor.** O texto aparece formatado enquanto você escreve (títulos, negrito, itálico, listas, citações e código). Os símbolos do Markdown só aparecem na linha do cursor. `- [ ]` vira uma caixa: clique nela ou use `Ctrl+Enter` na linha. As notas salvam sozinhas depois de uma pausa curta, o indicador mostra **Salvando…**, **Salvo** ou **Não salvo**, e `Ctrl+S` salva na hora.
-- **Links e tags.** Digite `[[` para escolher uma nota pelo nome, sem se preocupar com acentos. Um link para uma nota que ainda não existe aparece tracejado, e o clique oferece criá-la. Escreva `#tag` no texto para marcar a nota; a navegação conta as notas de cada tag e filtra pelo clique.
-- **Conexões.** O botão **Conexões** mostra o mapa das suas notas: as ligadas ficam perto, e os grupos sem ligação se separam. Dá para arrastar um nó, usar o zoom e **Centralizar mapa**. As opções de mostrar ou ocultar as páginas do dia e as notas soltas ficam salvas, e **Ver como lista** mostra as mesmas notas em ordem, para usar pelo teclado. A nota aberta mostra quem liga para ela, os links dela, as tags e o grafo local.
+- **Links e etiquetas.** Digite `[[` para escolher uma nota pelo nome, sem se preocupar com acentos. Um link para uma nota que ainda não existe aparece tracejado, e o clique oferece criá-la. Escreva `#tag` no texto para marcar a nota; a navegação conta as notas de cada etiqueta e filtra pelo clique.
+- **Conexões.** O item **Explorar conexões**, na lista de notas, mostra o mapa das suas notas: as ligadas ficam perto, e os grupos sem ligação se separam. Dá para arrastar um nó, usar o zoom e **Centralizar mapa**. As opções de mostrar ou ocultar as páginas do dia e as notas soltas ficam salvas, e **Ver como lista** mostra as mesmas notas em ordem, para usar pelo teclado. A busca e o filtro de etiqueta destacam no mapa as notas que combinam. O botão **Conexões** abre o painel da nota aberta: **Citada por**, **Esta nota cita**, as etiquetas e o grafo local.
+- **Anotar com a tecla `N`.** Em qualquer tela, com o cursor fora de um campo de texto, `N` abre uma folha pequena: escreva e aperte `Ctrl+Enter` (ou o botão **Anotar**) para o texto entrar no fim da página de hoje, sem mexer no que já estava lá.
 - **Falar com o Noto no Cérebro.** O botão **Falar com o Noto** abre uma conversa ao lado da nota. Conte o que está pensando ou peça para organizar a nota aberta: o Noto propõe notas novas, ligações com o motivo, entradas nos mapas e tarefas. Nada muda antes de você aprovar o plano, e **Desfazer** tira o que entrou. O texto que você escreveu nunca é apagado nem reescrito: o Noto só acrescenta no fim.
 - **Só IA paga e `#privado`.** A conversa do Cérebro só envia texto para o Claude (chave de API) ou o ChatGPT (login). Com Groq, Gemini ou sem IA, nada sai do computador. Uma nota com a tag `#privado` nunca vai para a IA.
-- No menu do Cérebro ficam **Abrir pasta**, que mostra os arquivos das notas, e **Exportar cópia das notas**, que leva as notas a uma nova pasta.
+- No menu **Mais ações** do Cérebro ficam **Abrir a pasta do Cérebro**, que mostra os arquivos das notas, e **Exportar cópia das notas**, que leva as notas a uma nova pasta.
 
 ### Atalhos
 
@@ -151,6 +154,7 @@ O **Cérebro** é o caderno de notas do Noto. As notas são arquivos de texto co
 | `Q` | Adicionar uma tarefa |
 | `K` | Falar com o Noto |
 | `/` | Buscar tarefas |
+| `N` | Anotar na página de hoje |
 | `Esc` | Fechar o painel da tarefa ou a janela aberta |
 | `Ctrl+N` | Começar uma conversa nova, na tela da conversa |
 | `Ctrl+=` e `Ctrl+−` | Aumentar e diminuir o zoom (`Ctrl+0` volta ao normal) |

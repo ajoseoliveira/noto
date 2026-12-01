@@ -21,16 +21,17 @@ If you installed Noto before, download this version once; from now on Noto tells
 
 The names in quotes are the ones you will see on screen.
 
-- **Tasks and views:** "Hoje" (today, with overdue tasks), "Entrada" (inbox: tasks with no project and no date), "Em breve" (upcoming, starting tomorrow), "Concluídas" (completed), projects, labels and search. Tasks have a description, date and time, repetition, priority, labels and subtasks.
+- **Tasks and views:** "Hoje" (today, with overdue tasks), "Entrada" (inbox: tasks with no project and no date), "Em breve" (upcoming, starting tomorrow), "Revisar" (review, which leads to the "Concluídas" and "Metas" pages), projects, labels and search. Tasks have a description, date and time, repetition, priority, labels and subtasks.
 - **Your plan for the day, inside "Hoje":** a "Comece por" card (start with) shows the next task, followed by "Atrasadas" (overdue), "Com hora" (timed, with a line marking "agora", now) and "Depois, nesta ordem" (then, in this order). "Reordenar" lets you move tasks up or down, and "Voltar à ordem sugerida" restores the suggested order. With an AI connected, "Ordenar com a IA" sets the order, explains each choice and can be undone with "Desfazer". Without AI, the plan still works.
 - **Quick add** (key `Q`): type a task in natural language, in Portuguese, such as `Pagar conta amanhã às 10h p1 #Pessoal @casa`, and Noto reads the date, time, repetition, priority, project and label.
 - **Reminders:** Windows notifications and an on-screen card with options to complete, open or snooze. Noto stays near the clock when you close the window, so it can remind you on time. To really quit, right-click its icon and choose **Sair do Noto**.
-- **Focus mode** ("Modo Foco") and **Progress** ("Progresso"): a Pomodoro timer per task, and a screen with your streak of days, what you completed and the focus time of the week.
-- **Goals** ("Metas"): quarter, month and week goals, linked to each other and to your tasks, with progress.
+- **Focus mode** ("Modo Foco"): a Pomodoro timer per task, and a free focus without a task.
+- **Review** ("Revisar"): one page to look back at your week, with your streak of days, your quarter goals saying whether you are on pace, everything you completed in the last 7 days and your focus time. It takes the place of the three sidebar items that used to hold completed tasks, your streak and your goals. With an AI connected, the button "Fazer a revisão da semana com o Noto" opens a conversation with the request ready, and it is only sent when you send it.
+- **Goals** ("Metas"): quarter, month and week goals, linked to each other and to your tasks, with progress. The "Metas" page and the "Concluídas" page (all completed tasks) are still there, one click from "Revisar" ("Ver as metas" and "Ver todas as concluídas").
 - **Routines** ("Rotinas"): lists of tasks you start in one click, such as a morning routine. Voice dictation uses the Windows voice typing (`Win+H`).
 - **Calendar:** you can paste the secret iCal address of your Google Calendar to see your events next to your tasks. It is read-only: Noto never changes anything in Google.
 - **Smart assistant (optional):** "Falar com o Noto" (key `K`) is a conversation where you ask Noto to create, move, complete or plan tasks and goals. It works with Claude, ChatGPT, Groq or Gemini. By default Noto proposes a plan and only applies it when you approve, with an Undo. Noto works fully without any AI.
-- **Cérebro:** a notebook of notes stored as plain Markdown files, with live formatting, links between notes with `[[ ]]`, tags with `#tag`, and a map of the connections between your notes.
+- **Cérebro:** a notebook of notes stored as plain Markdown files, with live formatting, links between notes with `[[ ]]`, tags with `#tag`, and a map of the connections between your notes. Press `N` on any screen, outside a text field, to jot a thought straight into the end of today's page ("Anotar na página de hoje").
 - **Backups:** every day, Noto keeps a copy of your data and lets you restore it in "Ajustes › Dados e cópias".
 
 ## Your data and privacy
