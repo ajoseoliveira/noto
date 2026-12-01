@@ -4,6 +4,13 @@ Aqui ficam as mudanças de cada versão que você pode notar ao usar o Noto, da 
 
 Cada versão é um título no formato `## [X.Y.Z] — AAAA-MM-DD`. Uma versão que ainda não foi publicada leva `não publicada` no lugar da data.
 
+## [0.2.3] — 2026-12-01
+
+- **Cara nova.** O Noto ganhou uma identidade visual própria: cores novas no tema claro e no escuro, as letras da família Noto e um ícone novo, que também aparece na bandeja do Windows, nos dois temas. A página de download acompanha o visual novo.
+- **Subtarefas de tarefas que se repetem.** Ao concluir uma tarefa que se repete, as subtarefas dela abrem de novo para a próxima vez, com a mesma data e o mesmo lembrete que tinham. O aviso diz **As subtarefas abriram de novo** (ou **A subtarefa abriu de novo**), e o **Desfazer** devolve tudo como estava. O mesmo vale quando o agente conclui a tarefa por você.
+- **Origem clicável.** No painel da tarefa, a **Origem** virou um botão: ele abre a nota de onde a tarefa veio no Cérebro, a partir do começo, para ler. Se a nota tiver sido apagada ou mudado de nome, aparece um aviso curto e você continua na tarefa.
+- **Tarefas ligadas.** O painel da nota mostra as **Tarefas ligadas** a ela, com o estado de cada uma (atrasada, aberta ou concluída). Um toque abre a tarefa.
+
 ## [0.2.2] — 2026-11-27
 
 - **Anotar com a tecla N.** Em qualquer tela, com o cursor fora de um campo de texto, aperte **N**, escreva e aperte **Ctrl+Enter** (ou o botão **Anotar**): o texto entra no fim da página de hoje do Cérebro, com a hora, sem mexer no que já estava lá, e o Noto confirma com o aviso **Anotado na página de hoje**. Se você fechar a folha no meio, o que escreveu continua guardado.

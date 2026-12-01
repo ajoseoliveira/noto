@@ -1,19 +1,28 @@
 # Avisos de terceiros
 
-O Noto usa a fonte e as bibliotecas listadas abaixo. Cada uma continua sob a licença do seu autor, copiada aqui como essas licenças pedem. Este arquivo acompanha o Noto; ele não muda os termos de uso do Noto, que estão em `LICENSE`.
+O Noto usa as fontes e as bibliotecas listadas abaixo. Cada uma continua sob a licença do seu autor, copiada aqui como essas licenças pedem. Este arquivo acompanha o Noto; ele não muda os termos de uso do Noto, que estão em `LICENSE`.
 
 Este arquivo é gerado a partir da lista de bibliotecas do Noto. Se você achar um erro, avise pelos Issues.
 
-## 1. Fonte Inter
+## 1. Fontes Google Noto
 
-A fonte **Inter** vai dentro do Noto e é distribuída sob a SIL Open Font License, Version 1.1. O texto completo segue (o mesmo arquivo `Inter-LICENSE.txt` acompanha os arquivos da fonte dentro do app).
+As fontes **Google Noto** (**Noto Sans**, **Noto Sans Display**, **Noto Serif** e **Noto Sans Mono**) vão empacotadas localmente dentro do Noto e são distribuídas sob a SIL Open Font License, Version 1.1. Os arquivos originais de licença (`notosans-OFL.txt`, `notosansdisplay-OFL.txt`, `notoserif-OFL.txt`, `notosansmono-OFL.txt` e `Noto-OFL-LICENSE.txt`) acompanham os arquivos das fontes dentro do app.
+
+- **Noto Sans** (`notosans-OFL.txt`): Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)
+- **Noto Sans Display** (`notosansdisplay-OFL.txt`): Copyright 2012 Google Inc. All Rights Reserved.
+- **Noto Serif** (`notoserif-OFL.txt`): Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)
+- **Noto Sans Mono** (`notosansmono-OFL.txt`): Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)
 
 ```text
-Copyright (c) 2016 The Inter Project Authors (https://github.com/rsms/inter)
+Google Noto Fonts (Noto Sans, Noto Sans Display, Noto Serif, Noto Sans Mono)
+
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)
+Copyright 2012 Google Inc. All Rights Reserved.
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
-http://scripts.sil.org/OFL
+https://scripts.sil.org/OFL
+
 
 -----------------------------------------------------------
 SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
@@ -28,7 +37,7 @@ with others.
 
 The OFL allows the licensed fonts to be used, studied, modified and
 redistributed freely as long as they are not sold by themselves. The
-fonts, including any derivative works, can be bundled, embedded,
+fonts, including any derivative works, can be bundled, embedded, 
 redistributed and/or sold with any software provided that any reserved
 names are not used by derivative works. The fonts and derivatives,
 however, cannot be released under any other type of license. The
@@ -54,7 +63,7 @@ new environment.
 "Author" refers to any designer, engineer, programmer, technical
 writer or other person who contributed to the Font Software.
 
-PERMISSION AND CONDITIONS
+PERMISSION & CONDITIONS
 Permission is hereby granted, free of charge, to any person obtaining
 a copy of the Font Software, to use, study, copy, merge, embed, modify,
 redistribute, and sell modified and unmodified copies of the Font
@@ -93,7 +102,7 @@ not met.
 
 DISCLAIMER
 THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
-EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
 MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
 OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
 COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,

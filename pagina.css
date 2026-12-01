@@ -2,9 +2,9 @@
    Cores, tipografia, espaços, raios e controles vêm só de tokens.css (cópia sem edição de src/tokens.css).
    Tema claro e escuro automáticos, pelo prefers-color-scheme que o tokens.css já traz. Sem script, sem movimento. */
 
-@font-face { font-family: Inter; src: url('fonts/Inter-Regular.ttf') format('truetype'); font-weight: 400; font-display: swap; }
-@font-face { font-family: Inter; src: url('fonts/Inter-SemiBold.ttf') format('truetype'); font-weight: 600; font-display: swap; }
-@font-face { font-family: 'Inter Display'; src: url('fonts/InterDisplay-Bold.ttf') format('truetype'); font-weight: 700; font-display: swap; }
+@font-face { font-family: 'Noto Sans Display'; src: url('fonts/NotoSansDisplay.ttf') format('truetype'); font-style: normal; font-weight: 100 900; font-display: swap; }
+@font-face { font-family: 'Noto Sans'; src: url('fonts/NotoSans.ttf') format('truetype'); font-style: normal; font-weight: 100 900; font-display: swap; }
+@font-face { font-family: 'Noto Sans Mono'; src: url('fonts/NotoSansMono.ttf') format('truetype'); font-style: normal; font-weight: 100 900; font-display: swap; }
 
 :root {
   /* Texto sobre --cor-acento-botao: branco, como manda o design system (não há token para isso; o app faz o mesmo). */
@@ -144,11 +144,12 @@ h3 {
   text-decoration: none;
   border-radius: var(--raio-sm);
 }
-/* Hover e pressionado: o rótulo ganha sublinhado nos dois temas. No claro o fundo também escurece
-   (token do design system, 6,4:1 com branco). No escuro o token de hover dá 4,18:1 e não é usado: o fundo não muda, por contraste. */
-.botao:hover, .botao:active { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 2px; }
-@media (prefers-color-scheme: light) {
-  .botao:hover, .botao:active { background: var(--cor-acento-botao-hover); }
+/* Hover e pressionado: o rótulo ganha sublinhado e o fundo passa para --cor-acento-botao-hover (contraste >= 5,4:1 nos dois temas). */
+.botao:hover, .botao:active {
+  background: var(--cor-acento-botao-hover);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-thickness: 2px;
 }
 .botao:focus-visible { border-radius: var(--raio-sm); }
 

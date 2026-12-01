@@ -1,26 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" fill="none">
   <defs>
-    <linearGradient id="fundo" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#2A93FF"/>
-      <stop offset="1" stop-color="#0A5FC4"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAF8F4"/>
+      <stop offset="100%" stop-color="#F3EFE6"/>
     </linearGradient>
-    <clipPath id="pagina"><rect x="268" y="176" width="532" height="672" rx="72"/></clipPath>
   </defs>
-  <!-- placa -->
-  <rect x="32" y="32" width="960" height="960" rx="224" fill="url(#fundo)"/>
-  <!-- caderno -->
-  <rect x="268" y="176" width="532" height="672" rx="72" fill="#FFFFFF"/>
-  <rect x="268" y="176" width="96" height="672" fill="#E4EDF9" clip-path="url(#pagina)"/>
-  <!-- espiral -->
-  <g fill="#14233A">
-    <rect x="212" y="262" width="132" height="48" rx="24"/>
-    <rect x="212" y="410" width="132" height="48" rx="24"/>
-    <rect x="212" y="558" width="132" height="48" rx="24"/>
-    <rect x="212" y="706" width="132" height="48" rx="24"/>
+  <rect x="3" y="3" width="1018" height="1018" rx="228" fill="url(#bg)" stroke="#E6E2D8" stroke-width="6"/>
+  <g id="noto-mark-incisao">
+    <polygon id="left-pillar" points="274.0,329.0 365.0,447.8 365.0,750.0 417.0,794.0 417.0,802.0 222.0,802.0 222.0,794.0 274.0,750.0" fill="#111521"/>
+    <polygon id="chisel-diagonal" points="222.0,222.0 365.0,222.0 750.0,724.4 750.0,802.0 674.4,802.0 274.0,279.4 222.0,230.0" fill="#111521"/>
+    <polygon id="right-pillar" points="659.0,222.0 802.0,222.0 802.0,230.0 750.0,274.0 750.0,674.8 659.0,556.1" fill="#111521"/>
+    <polygon id="indigo-glint-left" points="274.0,329.0 365.0,447.8 365.0,454.9 274.0,336.2" fill="#4F46E5" opacity="0.82"/>
+    <polygon id="indigo-glint-right" points="659.0,548.9 750.0,667.7 750.0,674.8 659.0,556.1" fill="#4F46E5" opacity="0.82"/>
   </g>
-  <!-- linhas do caderno -->
-  <rect x="440" y="284" width="280" height="40" rx="20" fill="#C9D7EA"/>
-  <rect x="440" y="700" width="200" height="40" rx="20" fill="#C9D7EA"/>
-  <!-- marca de concluído -->
-  <path d="M452 520 L538 604 L712 418" fill="none" stroke="#0A6CD6" stroke-width="72" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
