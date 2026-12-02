@@ -4,6 +4,10 @@ Aqui ficam as mudanças de cada versão que você pode notar ao usar o Noto, da 
 
 Cada versão é um título no formato `## [X.Y.Z] — AAAA-MM-DD`. Uma versão que ainda não foi publicada leva `não publicada` no lugar da data.
 
+## [0.2.4] — 2026-12-02
+
+- **Subtarefa que não some mais.** Se uma tarefa tinha uma subtarefa em outro projeto e o projeto da tarefa foi excluído, aplicar ou desfazer uma mudança do agente apagava essa subtarefa, e o **Desfazer** não a devolvia. Agora ela fica, com as subtarefas dela. Se o agente a excluir, o **Desfazer** a devolve.
+
 ## [0.2.3] — 2026-12-01
 
 - **Cara nova.** O Noto ganhou uma identidade visual própria: cores novas no tema claro e no escuro, as letras da família Noto e um ícone novo, que também aparece na bandeja do Windows, nos dois temas. A página de download acompanha o visual novo.
