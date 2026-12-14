@@ -32,6 +32,14 @@ Se você instalou o Noto antes, baixe esta versão uma vez; daqui em diante o No
 - **Projetos:** criar, renomear, escolher a cor e excluir (com Desfazer).
 - **Tema** claro, escuro ou o do Windows, e layout que se ajusta a janelas estreitas.
 
+### Projetos de trabalho
+
+- **Quadro:** no cabeçalho de um projeto, o botão **Projeto de trabalho** troca a lista por um quadro com **A fazer**, **Fazendo**, **Em revisão** e **Feito**. As tarefas andam arrastando com o mouse ou pelo teclado, com os botões de cada cartão, e cada movimento tem Desfazer. Só você marca **Feito**. Desligar o botão volta à lista sem perder nada.
+- **Tarefa de erro:** no painel de uma tarefa do quadro, **Marcar como tarefa de erro** abre três campos: **O que aconteceu**, **O que era para acontecer** e **Como repetir**.
+- **Histórico:** o painel de cada tarefa do quadro mostra, em ordem, o que aconteceu com ela e quem fez (você, um agente ou alguém no GitHub). Com a tarefa em **Em revisão**, o painel traz **Aprovar e marcar Feito** e **Devolver para A fazer**, com um comentário opcional que entra no histórico.
+- **Aberto a agentes:** dá para ligar um agente de programação do seu computador ao Noto. Você escolhe quais projetos de trabalho ficam **Aberto a agentes**; todo projeto começa fechado, e a **Chave geral**, em **Ajustes › Agentes**, começa desligada e corta de uma vez o acesso de todos os agentes do seu computador. O agente lê e pega as tarefas desses projetos, comenta e manda para **Em revisão**; notas, memória e as outras tarefas nunca ficam à vista dele. Se ele mexer no Noto depois de uma ação sua, o Desfazer dela deixa de valer, e o Noto avisa que nada mudou.
+- **Ponte com o GitHub:** em **Ajustes › Agentes**, você conecta um repositório privado seu, e **Enviar ao GitHub**, no painel de uma tarefa do quadro, manda aquela tarefa como Issue, uma de cada vez. Comentários, solicitações de mudança ligadas e a Issue fechada ou reaberta aparecem no histórico da tarefa (a cada 15 minutos com o Noto aberto, ou na hora com **Ver retorno agora**). Uma Issue fechada leva a tarefa para **Em revisão**, nunca para **Feito**.
+
 ### Lembretes e atalho global
 
 - **Lembrete por tarefa com hora:** "Na hora" é o padrão. No painel da tarefa dá para escolher 5, 10 ou 30 minutos antes, 1 hora antes, 1 dia antes ou "Sem lembrete".
@@ -95,6 +103,7 @@ Por trás do Falar com o Noto há um agente com arquivos próprios, que você po
 - **Habilidades que já vêm prontas:** organizar atrasadas, montar o dia, planejar a semana, o mês e o trimestre, e revisar a semana, o mês e o trimestre.
 - **O agente te procura:** em quatro momentos (bom dia, atrasadas, revisão da semana e revisão do mês e do trimestre) o agente começa a conversa sozinho, com uma notificação do Windows. Você liga, desliga e muda os horários em **Ajustes › Lembretes**. A mensagem é montada no próprio Noto, então funciona sem internet e não gasta a cota grátis; nada sai do computador até você responder.
 - **Abrir com o Windows** (desligado por padrão): o Noto abre escondido na bandeja quando o Windows liga.
+- **Fora dos projetos de trabalho:** o agente do Noto não vê nem mexe nos projetos de trabalho nem nas tarefas deles.
 
 ### Conversa de planejamento
 
@@ -175,8 +184,10 @@ O **Cérebro** é o caderno de notas do Noto. As notas são arquivos de texto co
 ## Privacidade
 
 - **Não há conta nem servidor do Noto.** Seus dados ficam no seu computador.
-- **IA:** o que você escreve só sai do computador quando você usa a IA, e vai para o provedor que você escolheu. Estão junto o seu pedido, as tarefas abertas, os projetos, a memória e os compromissos de hoje. As chaves ficam criptografadas com a sua conta do Windows.
+- **IA:** o que você escreve só sai do computador quando você usa a IA, manda uma tarefa ao GitHub ou deixa um agente de programação ler um projeto de trabalho (veja abaixo). Na IA, vai para o provedor que você escolheu. Estão junto o seu pedido, as tarefas abertas, os projetos, a memória e os compromissos de hoje. As chaves ficam criptografadas com a sua conta do Windows.
 - **Google Agenda:** só leitura, pelo endereço secreto que você colou.
+- **Ponte com o GitHub:** só quando você aperta **Enviar ao GitHub**, o título e a descrição daquela tarefa (e, se for de erro, os três campos) vão como Issue para o repositório privado que você conectou. Depois disso o Noto só lê o que acontece nessa Issue.
+- **Agentes de programação:** um agente que você liga ao Noto só vê os projetos de trabalho abertos a agentes e as tarefas deles, e só com a chave geral ligada. O que ele faz com o que lê segue as regras do próprio agente.
 - **Atualização:** o Noto consulta o GitHub para saber se há uma versão nova. Nada do que você escreve vai junto nessa consulta.
 - **Ditado por voz:** usa os serviços de fala da Microsoft, pelo Windows.
 

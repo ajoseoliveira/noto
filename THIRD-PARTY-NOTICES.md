@@ -114,7 +114,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 
 ## 2. Bibliotecas de produção
 
-57 pacotes, cada um com a versão e a licença que ele declara. A lista é a das bibliotecas de produção do Noto; ferramentas usadas só para construir o app não entram. A lista segue o que o Noto declara como biblioteca de produção, e um ou outro pacote dela pode não chegar ao programa instalado (por exemplo, quando só uma ferramenta de linha de comando de outra biblioteca o usa).
+60 pacotes, cada um com a versão e a licença que ele declara. A lista é a das bibliotecas de produção do Noto; ferramentas usadas só para construir o app não entram. A lista segue o que o Noto declara como biblioteca de produção, e um ou outro pacote dela pode não chegar ao programa instalado (por exemplo, quando só uma ferramenta de linha de comando de outra biblioteca o usa).
 
 | Pacote | Versão | Licença |
 |---|---|---|
@@ -139,6 +139,8 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 | `@lezer/lr` | 1.4.12 | MIT |
 | `@lezer/markdown` | 1.8.1 | MIT |
 | `@marijn/find-cluster-break` | 1.0.4 | MIT |
+| `@modelcontextprotocol/core` | 2.4.0 | Apache-2.0 |
+| `@modelcontextprotocol/server` | 2.4.0 | Apache-2.0 |
 | `@opentelemetry/api` | 1.10.0 | Apache-2.0 |
 | `@stablelib/base64` | 1.0.1 | MIT |
 | `@types/react` | 19.3.0 | MIT |
@@ -175,6 +177,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 | `ts-algebra` | 2.0.0 | MIT |
 | `universalify` | 2.0.1 | MIT |
 | `w3c-keyname` | 2.2.8 | MIT |
+| `zod` | 4.6.7 | MIT |
 
 ## 3. Avisos de copyright dos pacotes
 
@@ -222,6 +225,10 @@ Cada linha abaixo vem do arquivo de licença do próprio pacote.
   - Copyright (C) 2020 by Marijn Haverbeke and others
 - `@marijn/find-cluster-break` 1.0.4
   - Copyright (C) 2024 by Marijn Haverbeke
+- `@modelcontextprotocol/core` 2.4.0
+  - Copyright (c) 2024-2025 Model Context Protocol a Series of LF Projects, LLC.
+- `@modelcontextprotocol/server` 2.4.0
+  - Copyright (c) 2024-2025 Model Context Protocol a Series of LF Projects, LLC.
 - `@opentelemetry/api` 1.10.0
   - (o pacote não traz aviso de copyright próprio)
 - `@stablelib/base64` 1.0.1
@@ -295,6 +302,8 @@ Cada linha abaixo vem do arquivo de licença do próprio pacote.
   - Copyright (c) 2017, Ryan Zimmerman
 - `w3c-keyname` 2.2.8
   - Copyright (C) 2016 by Marijn Haverbeke and others
+- `zod` 4.6.7
+  - Copyright (c) 2025 Colin McDonnell
 
 ## 4. Texto das licenças
 
